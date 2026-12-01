@@ -1,0 +1,9 @@
+CENTRAL COMERCIAL SAFEFLOW
+
+Esta pasta adiciona uma área comercial ao site existente sem alterar as páginas do site.
+
+Acesso: /central/
+Administrador: /central/admin.php (somente admin@safeflow.com.br com perfil Administrador)
+Chat da empresa: /central/chat.php (requer login no sistema)
+
+A central usa as contas e a sessão do SafeFlow. A tabela mensagens_admin é criada automaticamente no primeiro acesso ao painel ou chat. Solicitações vêm da tabela solicitacoes_orcamento; empresas ativas são contas de usuário ativas que não são administradoras.
